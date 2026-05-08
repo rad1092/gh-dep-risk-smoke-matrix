@@ -3,3 +3,9 @@ name = "fixture-root"
 version = "0.1.0"
 category = "main"
 optional = false
+
+[[package]]
+name = "requests"
+version = "2.32.3"
+category = "main"
+optional = false
