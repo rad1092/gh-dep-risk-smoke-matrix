@@ -1,4 +1,4 @@
 [project]
 name = "python-pyproject-app"
 version = "0.1.0"
-dependencies = []
+dependencies = ["requests==2.32.3"]
