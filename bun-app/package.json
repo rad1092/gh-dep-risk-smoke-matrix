@@ -3,5 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "packageManager": "bun@1.2.0",
-  "dependencies": {}
+  "dependencies": {
+    "chalk": "5.0.0"
+  }
 }
