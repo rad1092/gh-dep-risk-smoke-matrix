@@ -5,3 +5,8 @@ revision = 2
 name = "fixture-root"
 version = "0.1.0"
 source = { virtual = "." }
+
+[[package]]
+name = "requests"
+version = "2.32.3"
+source = { registry = "https://pypi.org/simple" }
