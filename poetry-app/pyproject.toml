@@ -1,0 +1,8 @@
+[tool.poetry]
+name = "poetry-app"
+version = "0.1.0"
+description = "gh-dep-risk Poetry smoke fixture"
+authors = ["Smoke Fixture <smoke@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"

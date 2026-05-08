@@ -1,0 +1,1 @@
+# Baseline intentionally has no direct dependencies.

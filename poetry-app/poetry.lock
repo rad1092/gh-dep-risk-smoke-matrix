@@ -1,0 +1,5 @@
+[[package]]
+name = "fixture-root"
+version = "0.1.0"
+category = "main"
+optional = false

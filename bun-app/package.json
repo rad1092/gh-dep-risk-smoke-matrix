@@ -1,0 +1,7 @@
+{
+  "name": "bun-app",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "bun@1.2.0",
+  "dependencies": {}
+}
