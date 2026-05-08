@@ -1,4 +1,6 @@
 {
   "lockfileVersion": 1,
-  "packages": {}
+  "packages": {
+    "chalk": ["chalk@5.0.0", ""]
+  }
 }
