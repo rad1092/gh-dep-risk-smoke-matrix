@@ -6,3 +6,4 @@ authors = ["Smoke Fixture <smoke@example.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.11"
+requests = "^2.32"
