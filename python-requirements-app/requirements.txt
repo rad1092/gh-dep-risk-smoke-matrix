@@ -1,1 +1,2 @@
 # Baseline intentionally has no direct dependencies.
+fastapi==0.115.0
