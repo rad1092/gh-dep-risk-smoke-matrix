@@ -1,3 +1,10 @@
 __metadata:
   version: 8
   cacheKey: 10c0
+
+"chalk@npm:5.0.0":
+  version: 5.0.0
+  resolution: "chalk@npm:5.0.0"
+  checksum: 10c0-smoke-chalk
+  languageName: node
+  linkType: hard
